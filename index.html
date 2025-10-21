@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Discover Alvor See Front Hotel – a seaside escape with authentic experiences in Portugal." />
+  <meta property="og:title" content="Alvor See Front Hotel" />
+  <meta property="og:description" content="Discover Alvor See Front Hotel – a seaside escape with authentic experiences in Portugal." />
+  https://alvorseefront.example.com/index.html
+  <title>Alvor Sea Front Hotel</title>
+  <style>
+    body { margin: 0; font-family: sans-serif; line-height: 1.6; background: #fff; color: #333; }
+    header { position: sticky; top: 0; background: #005f73; color: #fff; padding: 1em; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { margin: 0; font-size: 1.5em; }
+    .lang-toggle { cursor: pointer; background: #0a9396; border: none; color: #fff; padding: 0.5em; }
+    main { padding: 1em; }
+    .hero { background: #94d2bd; padding: 2em; text-align: center; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1em; margin: 2em 0; }
+    .card { background: #e9d8a6; padding: 1em; border-radius: 8px; }
+    .card img { width: 100%; height: auto; border-radius: 4px; }
+    .quiz, .map, .ugc { margin: 2em 0; }
+    .quiz label { display: block; margin: 0.5em 0; }
+    .map iframe { width: 100%; height: 300px; border: 0; }
+    footer { background: #005f73; color: #fff; padding: 1em; text-align: center; }
+    button:focus, .lang-toggle:focus { outline: 2px solid #000; }
+  </style>
+</head>
+<body>
+  <header role="banner">
+    <h1>Alvor Sea Front Hotel</h1>
+    <button class="lang-toggle" onclick="toggleLang()">PT / EN</button>
+  </header>
+  <main role="main">
+    <section class="hero" aria-label="Hero Section">
+      <h2 id="hero-title">Escape to the sea</h2>
+      <p id="hero-desc">Enjoy authentic Portuguese hospitality with unforgettable views.</p>
+    </section>
+
+    <section class="cards" aria-label="Experiences">
+      <div class="card" id="card1">
+      <img src="234.webp" alt="Sea Breeze Dinner" />
+        <h3 id="card1-title">Sea Breeze Dinner</h3>
+        <p id="card1-desc">Dine with the Atlantic breeze at our rooftop restaurant. Fresh seafood and sunset views await.</p>
+        <p><strong>Tags:</strong> tradition, sea view</p>
+        <p><strong>Duration/Price:</strong> 2h / €35</p>
+        <p><strong>Where:</strong> Rooftop Restaurant</p>
+        <button onclick="alert('Book Sea Breeze Dinner')">Book Now</button>
+      </div>
+      <div class="card" id="card2">
+          <img src="OIP.webp" alt="Sea Breeze Dinner" />
+        <h3 id="card2-title">Kayak Adventure</h3>
+        <p id="card2-desc">Explore hidden caves and coastlines with our guided kayak tours. Perfect for thrill seekers.</p>
+        <p><strong>Tags:</strong> adventure, sea view</p>
+        <p><strong>Duration/Price:</strong> 3h / €45</p>
+        <p><strong>Where:</strong> Beachfront</p>
+        <button onclick="alert('Book Kayak Adventure')">Book Now</button>
+      </div>
+      <div class="card" id="card3">
+         <img src="567.webp" alt="Local Market Tour" />
+        <h3 id="card3-title">Local Market Tour</h3>
+        <p id="card3-desc">Discover Alvor’s vibrant market with a local guide. Taste, shop, and learn the stories behind the stalls.</p>
+        <p><strong>Tags:</strong> tradition, budget</p>
+        <p><strong>Duration/Price:</strong> 1.5h / €15</p>
+        <p><strong>Where:</strong> Alvor Market</p>
+        <button onclick="alert('Book Market Tour')">Book Now</button>
+      </div>
+    </section>
+
+    <section class="quiz" aria-label="Mood Quiz">
+      <h2>Find your experience</h2>
+      <form id="moodForm">
+        <label><input type="checkbox" name="mood" value="adventure" /> Adventure</label>
+        <label><input type="checkbox" name="mood" value="tradition" /> Tradition</label>
+        <label><input type="checkbox" name="mood" value="sea view" /> Sea View</label>
+        <label><input type="checkbox" name="mood" value="budget" /> Budget</label>
+        <button type="button" onclick="recommend()">Recommend</button>
+      </form>
+    </section>
+
+    <section class="map" aria-label="Map Location">
+      <h2>Find us</h2>
+      https://www.google.com/maps/embed?pb=!1m18!...
+    </section>
+
+    <section class="ugc" aria-label="User Stories">
+      <h2>Share your story</h2>
+      <p>Tag us on social media or submit your experience below:</p>
+      <form>
+        <label for="story">Your story:</label><br />
+        <textarea id="story" rows="4" cols="50"></textarea><br />
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>© 2024 Alvor Sea Front Hotel</p>
+    <p>Images from Unsplash – Sea (Ben White), Kayak (Austin Neill), Market (Annie Spratt)</p>
+  </footer>
+
+  <script>
+    const i18n = {
+      en: {
+        heroTitle: "Escape to the sea",
+        heroDesc: "Enjoy authentic Portuguese hospitality with unforgettable views.",
+        card1: {
+          title: "Sea Breeze Dinner",
+          desc: "Dine with the Atlantic breeze at our rooftop restaurant. Fresh seafood and sunset views await."
+        },
+        card2: {
+          title: "Kayak Adventure",
+          desc: "Explore hidden caves and coastlines with our guided kayak tours. Perfect for thrill seekers."
+        },
+        card3: {
+          title: "Local Market Tour",
+          desc: "Discover Alvor’s vibrant market with a local guide. Taste, shop, and learn the stories behind the stalls."
+        }
+      },
+      pt: {
+        heroTitle: "Fuja para o mar",
+        heroDesc: "Desfrute da hospitalidade portuguesa autêntica com vistas inesquecíveis.",
+        card1: {
+          title: "Jantar Brisa do Mar",
+          desc: "Jante com a brisa atlântica no nosso restaurante no terraço. Marisco fresco e vistas do pôr do sol esperam por si."
+        },
+        card2: {
+          title: "Aventura de Kayak",
+          desc: "Explore grutas escondidas e a costa com os nossos passeios guiados de kayak. Perfeito para aventureiros."
+        },
+        card3: {
+          title: "Tour pelo Mercado Local",
+          desc: "Descubra o vibrante mercado de Alvor com um guia local. Prove, compre e conheça as histórias por trás das bancas."
+        }
+      }
+    };
+
+    let currentLang = "en";
+    function toggleLang() {
+      currentLang = currentLang === "en" ? "pt" : "en";
+      document.getElementById("hero-title").textContent = i18n[currentLang].heroTitle;
+      document.getElementById("hero-desc").textContent = i18n[currentLang].heroDesc;
+      document.getElementById("card1-title").textContent = i18n[currentLang].card1.title;
+      document.getElementById("card1-desc").textContent = i18n[currentLang].card1.desc;
+      document.getElementById("card2-title").textContent = i18n[currentLang].card2.title;
+      document.getElementById("card2-desc").textContent = i18n[currentLang].card2.desc;
+      document.getElementById("card3-title").textContent = i18n[currentLang].card3.title;
+      document.getElementById("card3-desc").textContent = i18n[currentLang].card3.desc;
+    }
+
+    function recommend() {
+      const moods = Array.from(document.querySelectorAll('input[name="mood"]:checked')).map(el => el.value);
+      let match = "";
+      if (moods.includes("adventure")) match = "card2";
+      else if (moods.includes("tradition") && moods.includes("budget")) match = "card3";
+      else if (moods.includes("sea view")) match = "card1";
+      if (match) document.getElementById(match).scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Cookie consent and analytics (privacy-friendly)
+    /*
+    if (confirm("We use cookies to improve your experience. Accept?")) {
+      var script = document.createElement("script");
+      script.src = "https://plausible.io/js/plausible.js";
+      script.defer = true;
+      document.head.appendChild(script);
+    }
+    */
+  </script>
+</body>
+</html>
